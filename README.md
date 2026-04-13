@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Philipp Horn 👋
 
-<!--
-**h3rb3rn/h3rb3rn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior DevOps Engineer | System Architect | Open Source Advocate**
 
-Here are some ideas to get you started:
+I build resilient, deterministic, and sovereign IT infrastructure. My focus is on the symbiosis of legacy hardware and modern, cloud-native deployments (Docker, Podman, Proxmox, LXC) for highly regulated environments (BaFin, DORA, KRITIS). 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*“Digital sovereignty is not a political buzzword; it's a measurable technical state.”*
+
+### 🚀 Current Focus: MoE Sovereign
+I am the creator of **[MoE Sovereign](https://github.com/h3rb3rn/moe-sovereign)**, a fully self-hosted, deterministically-routed Mixture-of-Experts orchestrator. It demonstrates how to run enterprise-grade, GraphRAG-augmented AI pipelines entirely air-gapped on heterogenous consumer and legacy GPUs.
+
+### 🛠️ Tech Stack & Expertise
+* **Infrastructure:** Proxmox, Kubernetes (OpenShift, k3s), Linux Administration (Debian/Ubuntu)
+* **Containerization:** Docker, rootless Podman, LXC, Systemd Quadlets
+* **Orchestration & AI:** LangGraph, Ollama, vLLM, MCP (Model Context Protocol)
+* **Data Tier:** PostgreSQL, Neo4j, Valkey, ChromaDB, Kafka (KRaft)
+* **Observability:** Prometheus, Grafana Loki, Alloy, W3C Traceparent
+
+### 📫 Connect with me
+- 💼 [LinkedIn](https://www.linkedin.com/in/philipp-horn-dev/)
+- 🐘 [Fediverse](https://social.dorf-post.de/profile/h3rb3rn/)
+- 🎥 [YouTube (@4noobsDE)](https://www.youtube.com/@4noobsDE)
+- 🌐 [philipp-horn.dev](https://philipp-horn.dev)
